@@ -1,0 +1,32 @@
+body { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; font: 16px Arial, sans-serif; color: #20344c; background: #f2f5f9; }
+h1 { margin: 0; font-size: 26px; }
+header, .summary, form { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+header, .summary { justify-content: space-between; }
+header { background: #20344c; color: white; padding: 16px 20px; border-radius: 8px; }
+header button { background: white; color: #20344c; }
+.summary { margin-top: 20px; }
+.summary p { margin: 0; padding: 12px 16px; background: #dfedff; border-left: 4px solid #2463ad; }
+strong { margin-left: 8px; font-size: 21px; }
+
+body > form, .products { background: white; border: 1px solid #d5deea; border-radius: 8px; margin-top: 20px; }
+body > form { padding: 20px; align-items: end; }
+input, select { display: block; padding: 8px; margin-top: 6px; border: 1px solid #adbccd; border-radius: 4px; font: inherit; }
+input[type="number"] { width: 130px; }
+a { color: #205ca5; }
+button, .button { display: inline-block; padding: 9px 14px; border: 0; border-radius: 5px; font: inherit; cursor: pointer; text-decoration: none; background: #205ca5; color: white; }
+.add { background: #13734c; }
+.delete { background: #b32736; }
+
+.login { max-width: 320px; margin: 15vh auto; padding: 28px; display: block; }
+.login h1 { text-align: center; }
+.login label, .login button { display: block; margin-top: 20px; }
+.login input, .login button { width: 100%; box-sizing: border-box; }
+.login p { color: #b32736; }
+
+.products { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 12px; }
+th { background: #e3eaf3; }
+tr:nth-child(odd) { background: #f6f8fb; }
+td:last-child { white-space: nowrap; }
+img { display: block; width: 64px; height: 64px; object-fit: contain; }
